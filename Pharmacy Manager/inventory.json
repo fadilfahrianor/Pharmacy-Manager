@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1776044016,
+        "obat": "Stetoskop",
+        "deskripsi": "Alat buat mendengar organ tubuh",
+        "foto": "https://wallpapercave.com/wp/wp3864482.jpg",
+        "kategori": "Sirup"
+    },
+    {
+        "id": 1776044076,
+        "obat": "Silex",
+        "deskripsi": "Untuk bantu meredakan batuk berdahak.",
+        "foto": "https://d1vbn70lmn1nqe.cloudfront.net/prod/wp-content/uploads/2024/04/04015107/Silex-Sirup-100-ml-2.jpg",
+        "kategori": "Sirup"
+    },
+    {
+        "id": 1776044362,
+        "obat": "Paracetamol",
+        "deskripsi": "Obat sakit kepala, demam",
+        "foto": "https://d2qjkwm11akmwu.cloudfront.net/products/648032_11-7-2019_11-43-53.jpg",
+        "kategori": "Tablet"
+    },
+    {
+        "id": 1776044940,
+        "obat": "Vitamin C",
+        "deskripsi": "Untuk meningkatkan kekebalan tubuh",
+        "foto": "https://content.farmasi.cz/Product/1002167_400.jpg",
+        "kategori": "Vitamin"
+    },
+    {
+        "id": 1776046124,
+        "obat": "Cacing",
+        "deskripsi": "Untuk menghilangkan cacing.",
+        "foto": "https://mmc.tirto.id/image/2025/08/21/obat-cacing-vermoran_ratio-16x9.jpg",
+        "kategori": "Tablet"
+    },
+    {
+        "id": 1776046313,
+        "obat": "Hurix",
+        "deskripsi": "Untuk demam anak-anak.",
+        "foto": "https://www.hurixs.com.my/onlinestore/1407-large_default/hurix-s-sirap-ubat-batuk-untuk-kanak-kanak.jpg",
+        "kategori": "Sirup"
+    }
+]
